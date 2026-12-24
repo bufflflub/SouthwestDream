@@ -1,0 +1,15 @@
+{
+  "name": "Rockhounding Map",
+  "short_name": "RockMap",
+  "start_url": "./rockhounding_ultimate_map.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2e8b57",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/69/69524.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
